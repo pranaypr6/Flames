@@ -1,0 +1,15 @@
+# FLAMES
+
+> Free Android app and website for FLAMES, the school name game. Type two names; the shared letters are crossed out and the rest are counted to give Friends, Lovers, Affection, Marriage, Enemy or Siblings. For fun only.
+
+- App (Android, free, contains ads): https://play.google.com/store/apps/details?id=com.app.flames
+- The website also has a love percentage calculator that works from two names and shows its working.
+- Names typed on the website stay in the browser.
+
+## Pages
+- [FLAMES calculator](https://pranaypr6.github.io/Flames/)
+- [Love calculator by name](https://pranaypr6.github.io/Flames/love-calculator-by-name.html)
+- [How to play FLAMES on paper](https://pranaypr6.github.io/Flames/how-to-play-flames.html)
+- [What FLAMES means](https://pranaypr6.github.io/Flames/flames-meaning.html)
+- [FLAMES result table](https://pranaypr6.github.io/Flames/flames-result-table.html)
+- [Is FLAMES real or fake?](https://pranaypr6.github.io/Flames/is-flames-real.html)
